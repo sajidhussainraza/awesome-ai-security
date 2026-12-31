@@ -45,6 +45,7 @@ Every link in this list was checked live on 23 December 2026. Links that no long
 
 ## Learning and Hands-On Practice
 
+- [Model Armor inspection records](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/model-armor) - Reads existing Google Cloud Model Armor results to distinguish inspected messages from messages that skipped inspection.
 - [Simon Willison: Prompt Injection Series](https://simonwillison.net/series/prompt-injection/) - The clearest running explanation of prompt injection and why it is not solved.
 - [Lakera Gandalf](https://gandalf.lakera.ai/) - Hands-on game for practising prompt injection against a defended LLM.
 
